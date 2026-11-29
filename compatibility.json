@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "minimumSDKVersion": "0.0.27",
-  "sdkVersion": "0.0.40",
+  "sdkVersion": "0.0.41",
   "status": "qualified",
-  "cliArchiveSHA256": "85a12f0ebc32f30ea0648ce0ee409cbd708578c51a6bf137a3821c842fa04b3e",
+  "cliArchiveSHA256": "1c0d2c7d23a6ca2c065618459f7a1a232a5b73de2b380888c777195f02c8b72e",
   "skillsRevision": "72337168edcac0ed98561bbc353ecbe05aeef749"
 }
