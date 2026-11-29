@@ -1,6 +1,6 @@
 {
   "name": "oxvm",
-  "version": "0.0.40",
+  "version": "0.0.41",
   "description": "Build browser applications with the OxVM SDK, extend its Linux Python starter, and diagnose integration errors.",
   "skills": "./skills/"
 }
